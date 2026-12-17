@@ -1,0 +1,235 @@
+.pledge-page {
+  padding: 72px 24px 96px;
+  background:
+    radial-gradient(circle at top left, var(--color-primary-soft), transparent 34%),
+    var(--color-background);
+}
+
+.pledge-container {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.pledge-heading h1,
+.pledge-verification h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  line-height: 1.05;
+}
+
+.pledge-heading > p:not(.section-kicker),
+.pledge-verification > p:not(.section-kicker) {
+  max-width: 720px;
+  margin: 22px 0 0;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.pledge-message {
+  margin: 28px 0;
+  padding: 16px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.pledge-form,
+.acknowledgement,
+.pledge-history,
+.verification-card {
+  margin-top: 36px;
+  padding: clamp(26px, 5vw, 42px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.pledge-form h2,
+.pledge-history h2,
+.acknowledgement h2 {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.pledge-form > p,
+.acknowledgement > div > p {
+  margin: 14px 0 24px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.pledge-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  cursor: pointer;
+}
+
+.pledge-checkbox + .pledge-checkbox {
+  margin-top: 10px;
+}
+
+.pledge-checkbox input {
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  accent-color: var(--color-primary);
+}
+
+.pledge-consent {
+  margin-top: 20px;
+  background: var(--color-primary-soft);
+}
+
+.pledge-form .button {
+  margin-top: 24px;
+  cursor: pointer;
+}
+
+.acknowledgement {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 28px;
+  align-items: center;
+}
+
+.acknowledgement dl,
+.verification-card dl {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 24px 0 0;
+}
+
+.acknowledgement dl div,
+.verification-card dl div {
+  padding: 14px;
+  border-radius: var(--radius-small);
+  background: var(--color-surface-muted);
+}
+
+.acknowledgement dt,
+.verification-card dt {
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.acknowledgement dd,
+.verification-card dd {
+  margin: 7px 0 0;
+  color: var(--color-text);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.acknowledgement-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pledge-edit-preferences {
+  margin-top: 24px;
+}
+
+.pledge-edit-preferences h3 {
+  margin: 0 0 12px;
+  color: var(--color-text);
+}
+
+.button-danger {
+  border: 1px solid #f3b7b2;
+  background: #fff1f0;
+  color: var(--color-danger);
+  cursor: pointer;
+}
+
+.pledge-history article {
+  margin-top: 14px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+}
+
+.pledge-history h3,
+.pledge-history p {
+  margin: 0;
+}
+
+.pledge-history p {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+}
+
+.pledge-history article > span {
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-hover);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.pledge-verification {
+  min-height: 520px;
+}
+
+.verification-card p {
+  margin: 24px 0 0;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.pledge-verification > .button {
+  margin-top: 24px;
+}
+
+@media (max-width: 680px) {
+  .acknowledgement {
+    grid-template-columns: 1fr;
+  }
+
+  .acknowledgement svg {
+    justify-self: start;
+  }
+
+  .acknowledgement dl,
+  .verification-card dl {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+
+  .print-area {
+    position: absolute;
+    inset: 24px;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .no-print {
+    display: none;
+  }
+}

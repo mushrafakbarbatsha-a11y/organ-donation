@@ -1,0 +1,23 @@
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  padding: 20px 22px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.faq-item p {
+  margin: 16px 0 0;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}

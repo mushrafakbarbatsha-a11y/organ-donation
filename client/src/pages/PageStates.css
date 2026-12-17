@@ -1,0 +1,28 @@
+.page-state {
+  width: min(760px, calc(100% - 32px));
+  min-height: 540px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  padding: 72px 0;
+}
+
+.page-state h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.8rem, 8vw, 5.2rem);
+}
+
+.page-state > p:not(.section-kicker) {
+  max-width: 620px;
+  margin: 22px 0 30px;
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+
+.page-state .button svg {
+  margin-right: 9px;
+}

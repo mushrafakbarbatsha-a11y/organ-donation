@@ -1,0 +1,197 @@
+.volunteer-page {
+  padding: 72px 24px 96px;
+  background:
+    radial-gradient(circle at top left, var(--color-primary-soft), transparent 34%),
+    var(--color-background);
+}
+
+.volunteer-container {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.volunteer-container > h1,
+.certificate h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  line-height: 1.05;
+}
+
+.volunteer-container > p:not(.section-kicker) {
+  max-width: 720px;
+  margin: 22px 0 0;
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.volunteer-message,
+.volunteer-loading {
+  margin: 24px 0;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.volunteer-form,
+.volunteer-history,
+.volunteer-admin-list,
+.certificate {
+  margin-top: 32px;
+  padding: clamp(26px, 5vw, 42px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.volunteer-form {
+  display: grid;
+  gap: 16px;
+}
+
+.volunteer-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.volunteer-form input,
+.volunteer-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+.volunteer-form .button {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.volunteer-status {
+  margin-top: 24px;
+  padding: 14px;
+  border-radius: var(--radius-small);
+  background: var(--color-primary-soft);
+  color: var(--color-text);
+}
+
+.volunteer-history h2 {
+  margin: 0 0 18px;
+  color: var(--color-text);
+}
+
+.volunteer-history article,
+.volunteer-admin-list article {
+  margin-top: 14px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+}
+
+.volunteer-history h3,
+.volunteer-history p,
+.volunteer-admin-list h2,
+.volunteer-admin-list p {
+  margin: 0;
+}
+
+.volunteer-history p,
+.volunteer-admin-list p {
+  margin-top: 7px;
+  color: var(--color-text-muted);
+}
+
+.volunteer-history a {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.volunteer-admin-list article > div > span {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.volunteer-admin-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.certificate {
+  text-align: center;
+}
+
+.certificate h1 {
+  margin: 16px 0 22px;
+}
+
+.certificate p,
+.certificate li {
+  color: var(--color-text-muted);
+  line-height: 1.75;
+}
+
+.certificate ul {
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.certificate li {
+  padding: 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.certificate-note {
+  margin-top: 28px;
+  font-size: 0.88rem;
+}
+
+.button-danger {
+  border: 1px solid #f3b7b2;
+  background: #fff1f0;
+  color: var(--color-danger);
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .volunteer-history article,
+  .volunteer-admin-list article {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+
+  .print-area {
+    position: absolute;
+    inset: 24px;
+    border: 0;
+    box-shadow: none;
+  }
+
+  .no-print {
+    display: none;
+  }
+}

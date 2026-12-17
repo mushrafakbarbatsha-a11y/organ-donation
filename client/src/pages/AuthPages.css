@@ -1,0 +1,205 @@
+.auth-page,
+.dashboard-page {
+  min-height: 620px;
+  display: grid;
+  place-items: center;
+  padding: 72px 24px;
+  background:
+    radial-gradient(circle at top left, var(--color-primary-soft), transparent 36%),
+    var(--color-background);
+}
+
+.auth-page-login {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(220, 38, 38, 0.32), transparent 34%),
+    radial-gradient(circle at 85% 75%, rgba(220, 38, 38, 0.22), transparent 30%),
+    linear-gradient(135deg, #050505 0%, #160707 52%, #050505 100%);
+}
+
+.auth-page-login .auth-card {
+  border-color: rgba(220, 38, 38, 0.55);
+  background: rgba(10, 10, 10, 0.94);
+  box-shadow: 0 24px 70px rgba(220, 38, 38, 0.18);
+}
+
+.auth-page-login .auth-card h1,
+.auth-page-login .auth-card label,
+.auth-page-login .auth-card > p:not(.section-kicker) {
+  color: #ffffff;
+}
+
+.auth-page-login .section-kicker,
+.auth-page-login .auth-links a {
+  color: #ff4d4d;
+}
+
+.auth-page-login .auth-card input {
+  border-color: #541414;
+  background: #080808;
+  color: #ffffff;
+}
+
+.auth-page-login .auth-card input:focus-visible {
+  border-color: #ef4444;
+  outline-color: #ef4444;
+}
+
+.auth-page-login .auth-card .button-primary {
+  border-color: #dc2626;
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.auth-page-login .auth-card .button-primary:hover {
+  background: #ef4444;
+}
+
+.auth-card,
+.dashboard-card {
+  width: min(560px, 100%);
+  padding: clamp(28px, 6vw, 48px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.auth-card h1,
+.dashboard-card h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  line-height: 1.08;
+}
+
+.auth-card > p:not(.section-kicker),
+.dashboard-card > p:not(.section-kicker) {
+  margin: 18px 0 26px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.auth-card form {
+  display: grid;
+  gap: 10px;
+}
+
+.auth-card label {
+  margin-top: 10px;
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+.auth-card small {
+  color: var(--color-text-muted);
+}
+
+.auth-card form .button {
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.auth-card form .button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.auth-links {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.auth-links a {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.form-error,
+.form-success {
+  margin: 18px 0;
+  padding: 14px 16px;
+  border-radius: var(--radius-small);
+  line-height: 1.55;
+}
+
+.form-error {
+  border: 1px solid #f3b7b2;
+  background: #fff1f0;
+  color: var(--color-danger);
+}
+
+.form-success {
+  border: 1px solid #99d9c4;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-hover);
+}
+
+.auth-loading {
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+  color: var(--color-text-muted);
+}
+
+.dashboard-card {
+  width: min(760px, 100%);
+}
+
+.dashboard-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 1.4rem;
+}
+
+.dashboard-card dl {
+  margin: 28px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.dashboard-card dl div {
+  padding: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+}
+
+.dashboard-card dt {
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.dashboard-card dd {
+  margin: 8px 0 0;
+  color: var(--color-text);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .dashboard-card dl {
+    grid-template-columns: 1fr;
+  }
+}

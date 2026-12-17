@@ -1,0 +1,143 @@
+@import "./variables.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 10% 12%, rgba(239, 68, 68, 0.12), transparent 28%),
+    radial-gradient(circle at 90% 82%, rgba(239, 68, 68, 0.08), transparent 24%),
+    var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-primary-soft);
+  color: var(--color-text);
+}
+
+main > section {
+  animation: page-enter 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.auth-card,
+.dashboard-card,
+.feature-card,
+.info-card,
+.campaign-card,
+.campaign-detail,
+.campaign-form-container,
+.campaign-admin-list,
+.pledge-form,
+.acknowledgement,
+.pledge-history,
+.verification-card,
+.volunteer-form,
+.volunteer-history,
+.volunteer-admin-list,
+.certificate {
+  animation: card-enter 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.feature-card:nth-child(2),
+.info-card:nth-child(2),
+.campaign-card:nth-child(2) {
+  animation-delay: 90ms;
+}
+
+.feature-card:nth-child(3),
+.info-card:nth-child(3),
+.campaign-card:nth-child(3) {
+  animation-delay: 180ms;
+}
+
+.button-primary {
+  background: linear-gradient(110deg, #dc2626, #ef4444, #ff6262, #dc2626);
+  background-size: 260% 100%;
+  box-shadow: 0 10px 28px rgba(239, 68, 68, 0.28);
+  animation: button-glow 4s ease infinite;
+}
+
+.button-primary:hover {
+  background-position: 100% 0;
+  box-shadow: 0 14px 36px rgba(239, 68, 68, 0.38);
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes button-glow {
+  0%,
+  100% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
